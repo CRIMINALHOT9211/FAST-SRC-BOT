@@ -1,0 +1,24 @@
+# Secrets & Config
+.env
+.env.*
+!.env.example
+infinity_prime_config.json
+
+# Telegram Sessions & Databases
+*.session
+*.session-journal
+*.db
+*.db-wal
+*.db-shm
+*.cache
+forwarder_data/
+
+# Python & Logs
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+.venv/
+venv/
+tmp/
+downloads/

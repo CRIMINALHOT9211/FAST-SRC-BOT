@@ -1,0 +1,27 @@
+services:
+  - type: worker
+    name: infinity-src-bot
+    env: docker
+    plan: starter
+    autoDeploy: true
+    envVars:
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
+      - key: BOT_TOKEN
+        sync: false
+      - key: OWNER_ID
+        sync: false
+      - key: LOG_CHANNEL_ID
+        sync: false
+      - key: DUMP_GROUP_ID
+        sync: false
+      - key: PG_UPLOAD_MAX_WORKERS
+        value: "12"
+      - key: PG_UPLOAD_SESSIONS
+        value: "6"
+      - key: PG_UPLOAD_CHUNK_SIZE_KB
+        value: "512"
+      - key: PG_UPLOAD_STATUS_INTERVAL
+        value: "2.5"
